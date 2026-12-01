@@ -1,0 +1,13 @@
+{
+  "properties": [],
+  "rooms": [],
+  "tenants": [],
+  "bills": [],
+  "counters": {
+    "properties": 1,
+    "rooms": 1,
+    "tenants": 1,
+    "bills": 1,
+    "payments": 1
+  }
+}

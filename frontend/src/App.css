@@ -1,0 +1,58 @@
+
+.rf-app { min-height: 100vh; }
+.rf-main { min-width: 0; }
+.rf-field { display: flex; flex-direction: column; gap: 7px; min-width: 0; }
+.rf-field > span { font-size: 13px; font-weight: 600; color: var(--text-secondary, #667085); }
+.rf-field input, .rf-field select, .rf-field textarea {
+  width: 100%; min-width: 0; box-sizing: border-box;
+}
+.rf-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.rf-form > button, .rf-form > .bill-preview { grid-column: 1 / -1; }
+.rf-form > button { justify-self: start; }
+.panel-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.panel-heading h3 { margin: 0; }
+.rf-app .stats { margin-bottom: 20px; }
+.rf-app .stat-card { min-width: 0; overflow-wrap: anywhere; }
+.rf-app .stat-card strong { display: block; margin-top: 8px; font-size: clamp(18px, 2vw, 27px); }
+.rf-app .muted, .rf-app .small { color: #667085; }
+.rf-app .small { font-size: 12px; }
+.rf-app .table-wrap { width: 100%; overflow-x: auto; }
+.rf-app table { width: 100%; border-collapse: collapse; }
+.rf-app th, .rf-app td { padding: 12px 10px; text-align: left; border-bottom: 1px solid #eaecf0; white-space: nowrap; }
+.rf-app th { color: #667085; font-size: 12px; font-weight: 600; }
+.rf-app td { font-size: 13px; }
+.rf-app td small { display: block; margin-top: 4px; color: #667085; }
+.rf-app .secondary-button { background: transparent; color: inherit; border: 1px solid #d0d5dd; }
+.rf-app .search-input { width: 100%; box-sizing: border-box; margin: 12px 0 16px; }
+.rf-app .bill-preview { padding: 18px; border: 1px solid #e4e7ec; border-radius: 12px; background: #f9fafb; }
+.rf-app .bill-preview h3 { margin-top: 0; }
+.rf-app .bill-line, .rf-app .bill-total { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; }
+.rf-app .bill-total { border-top: 1px solid #d0d5dd; margin-top: 8px; font-size: 19px; }
+.rf-app .status-pill { display: inline-block; padding: 5px 9px; border-radius: 99px; background: #f2f4f7; color: #344054; font-size: 11px; font-weight: 700; }
+.rf-app .status-paid, .rf-app .status-active, .rf-app .status-verified { background: #dcfae6; color: #067647; }
+.rf-app .status-draft { background: #f2f4f7; color: #475467; }
+.rf-app .status-sent, .rf-app .status-partially_paid { background: #fef0c7; color: #93370d; }
+.rf-app .status-vacant { background: #d1fadf; color: #05603a; }
+.rf-app .status-occupied { background: #e0eaff; color: #3538cd; }
+.rf-app .status-vacated { background: #f2f4f7; color: #475467; }
+.rf-app .action-cell { white-space: normal; min-width: 180px; }
+.rf-app .action-cell button { margin: 2px; }
+.rf-app .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.rf-app .item-card { padding: 16px; border: 1px solid #eaecf0; border-radius: 12px; }
+.rf-app .item-card h3 { margin-top: 0; }
+.rf-app .list-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #eaecf0; }
+.rf-app .list-row small { display: block; margin-top: 4px; color: #667085; }
+.rf-app .inline-controls, .rf-app .top-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.rf-app .alert { display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; margin-bottom: 16px; border-radius: 9px; }
+.rf-app .alert-error { background: #fef3f2; color: #b42318; }
+.rf-app .alert-success { background: #ecfdf3; color: #027a48; }
+.rf-app .alert button { background: transparent; color: inherit; border: 0; }
+.rf-app .empty-state { padding: 20px 0; color: #667085; }
+.rf-app .connection-dot { display: inline-block; width: 8px; height: 8px; margin-right: 8px; border-radius: 50%; background: #12b76a; }
+.rf-app .rf-footer { padding: 28px 0 12px; font-size: 12px; color: #667085; }
+@media (max-width: 700px) {
+  .rf-form { grid-template-columns: 1fr; }
+  .rf-app .topbar { align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+  .rf-app .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .rf-app .content-grid { grid-template-columns: 1fr; }
+}
